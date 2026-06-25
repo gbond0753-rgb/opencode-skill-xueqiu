@@ -1,0 +1,7 @@
+interface:
+  display_name: "Xueqiu"
+  short_description: "按游资动向与行业主线筛选主板低价短线候选。"
+  default_prompt: "Use $xueqiu to复盘今天A股游资和行业主线，并给出主板低价短线候选池。"
+
+policy:
+  allow_implicit_invocation: true
